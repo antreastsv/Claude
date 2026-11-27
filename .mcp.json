@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "calliope": {
+      "type": "http",
+      "url": "https://www.calliopelabs.co/api/mcp"
+    }
+  }
+}
