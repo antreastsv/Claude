@@ -8,11 +8,10 @@ English · YouTube (Shorts + long videos) · TikTok
 
 That angle works on both platforms. Shorts and TikTok spread on "wait, that really happened?", and long videos earn on watch time.
 
-**Name ideas** (check that the YouTube handle and the TikTok username are free before you choose):
-- The Odd Archive
-- History Gone Sideways
-- Footnotes of History
-- Strange Ledger
+**Name: Strange Ledger**, with the handle `@strangeledger` on both YouTube and TikTok.
+- If that handle is taken, use `@strangeledgerhistory` or `@thestrangeledger`, the same on both platforms.
+- Tagline: *"History that sounds made up."*
+- Rejected: "The Odd Archive" (too close to the existing channel *Oddity Archive*) and "History Gone Sideways" (too close to *History Went Sideways*).
 
 ## 2. The look (keep it the same in every video)
 
