@@ -5,7 +5,7 @@
 **Name:** Strange Ledger
 **Username:** @strangeledger
 
-**Bio** (66 of the 80 characters TikTok allows):
+**Bio** (under TikTok's 80-character limit):
 ```txt
 History that sounds made up. 🕯️ A strange true story, every day.
 ```
